@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terminal-bg: #0a0e14;
+  --color-terminal-panel: #0f1419;
+  --color-terminal-border: #1f2937;
+  --color-terminal-green: #00ff9d;
+  --color-terminal-red: #ff4757;
+  --color-terminal-amber: #ffa502;
+  --color-terminal-text: #e5e7eb;
+  --color-terminal-dim: #6b7280;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+}
+
+body {
+  background-color: var(--color-terminal-bg);
+  color: var(--color-terminal-text);
+}
